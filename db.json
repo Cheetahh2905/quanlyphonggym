@@ -1,0 +1,45 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123456",
+      "role": "owner"
+    },
+    {
+      "id": "7eac",
+      "username": "phuctt",
+      "password": "29052002",
+      "role": "owner"
+    },
+    {
+      "id": "a189",
+      "username": "admin",
+      "password": "123456"
+    }
+  ],
+  "members": [
+    {
+      "id": "1",
+      "name": "Nguyễn Văn A",
+      "gender": "Nam",
+      "phone": "0901234567",
+      "email": "vana@gmail.com",
+      "membership": "Gói tháng",
+      "startDate": "2025-08-01",
+      "endDate": "2025-08-31",
+      "status": "Ngưng hoạt động"
+    },
+    {
+      "id": "2",
+      "name": "Trần Trọng Phúc",
+      "gender": "Nam",
+      "phone": "0789547871",
+      "email": "pt002269@gmail.com",
+      "membership": "Gói năm",
+      "startDate": "2025-08-07",
+      "endDate": "2026-08-07",
+      "status": "Đang hoạt động"
+    }
+  ]
+}
